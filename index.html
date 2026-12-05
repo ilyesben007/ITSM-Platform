@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e60000" />
+    <title>Accéder à la plateforme ITSM</title>
+    <style>
+      :root {
+        font-family: Arial, sans-serif;
+        color: #242424;
+        background: #f5f5f5;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+      }
+
+      main {
+        width: min(90% - 48px, 480px);
+        padding: 40px 24px;
+        text-align: center;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgb(0 0 0 / 10%);
+      }
+
+      h1 {
+        margin-top: 0;
+      }
+
+      a {
+        display: inline-block;
+        margin: 16px 0;
+        padding: 12px 24px;
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+        background: #e60000;
+        border-radius: 6px;
+      }
+
+      a:hover,
+      a:focus-visible {
+        background: #bf0000;
+      }
+
+      p {
+        line-height: 1.6;
+      }
+
+      code {
+        padding: 2px 5px;
+        background: #eee;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Plateforme ITSM</h1>
+      <p>Ouvrez l’application locale depuis le bouton ci-dessous.</p>
+      <a href="http://localhost:5173">Accéder au site</a>
+      <p>
+        Si le site ne répond pas, démarrez le frontend dans un terminal :
+        <br />
+        <code>cd frontend</code>, puis <code>npm run dev</code>.
+      </p>
+    </main>
+  </body>
+</html>
