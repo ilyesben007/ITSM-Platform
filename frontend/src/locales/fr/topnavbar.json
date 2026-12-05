@@ -1,0 +1,51 @@
+{
+  "brand": "Panneaux de support",
+
+  "language": {
+    "tooltip": "Langue"
+  },
+
+  "theme": {
+    "tooltip": "Activer/désactiver le mode nuit"
+  },
+
+  "notifications": {
+    "tooltip": "Notifications",
+    "title": "Notifications",
+    "markAllRead": "Tout marquer lu",
+    "empty": "Aucune notification",
+    "timeJustNow": "À l'instant",
+    "timeMinutes": "Il y a {{count}} min",
+    "timeHours": "Il y a {{count}}h",
+    "timeDays": "Il y a {{count}}j",
+    "messages": {
+      "assigned_employee":        "Votre ticket \"{{title}}\" a été assigné à {{actor}}.",
+      "assigned_technician":      "Un nouveau ticket vous a été assigné : \"{{title}}\".",
+      "solution":                 "Le technicien a proposé une solution pour votre ticket \"{{title}}\".",
+      "info":      "Le technicien vous a envoyé un message concernant votre ticket \"{{title}}\".", "status":                   "Le statut de votre ticket \"{{title}}\" a changé : {{status}}.",
+      "emp_reply": "{{actor}} a envoyé un message sur le ticket \"{{title}}\".",
+      "confirmed":                "{{actor}} a confirmé la résolution du ticket \"{{title}}\".",
+      "updated":                  "{{actor}} a modifié le ticket \"{{title}}\".",
+      "reopen":                   "{{actor}} a réouvert le ticket \"{{title}}\".",
+      "redirect":                 "Votre ticket \"{{title}}\" a été redirigé vers un autre service.",
+      "new_ticket_created":       "Votre ticket \"{{title}}\" a été créé avec succès.",
+      "new_ticket_service":       "Nouveau ticket dans votre service : \"{{title}}\".",
+      "sla_warning":              "🕐 SLA bientôt dépassé — Ticket #{{ticket}} \"{{title}}\" vous est assigné",
+      "sla_exceeded_assigned":    "⚠️ SLA dépassé — Ticket #{{ticket}} \"{{title}}\" vous est assigné",
+      "sla_exceeded_unassigned":  "⚠️ SLA dépassé — Ticket #{{ticket}} \"{{title}}\" non assigné (votre service)"
+    }
+  },
+
+  "profile": {
+    "myProfile": "Mon Profil",
+    "logout": "Déconnexion"
+  },
+
+  "roles": {
+    "technician": "Technicien",
+    "manager": "Manager",
+    "director": "directeur",
+    "employee": "Employé",
+    "admin": "Administrateur"
+  }
+}

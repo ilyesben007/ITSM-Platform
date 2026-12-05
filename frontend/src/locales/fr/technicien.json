@@ -1,0 +1,422 @@
+{
+  "ticketsService": {
+    "serviceRequired": "Aucun service n'est associé à votre compte. Demandez à un administrateur de vous affecter à un service.",
+    "loadError": "Impossible de charger les tickets du service.",
+    "retry": "Réessayer",
+    "updateStatusError": "Impossible de mettre à jour le statut du ticket.",
+    "header": {
+      "subtitle": "Tickets du service",
+      "subtitleManager": "Gestion des tickets",
+      "titlePrefix": "Service",
+      "titleFallback": "Tous les tickets",
+      "ticketCount_one": "{{count}} ticket",
+      "ticketCount_other": "{{count}} tickets"
+    },
+    "tabs": {
+      "current": "Tickets actuels",
+      "archives": "Archives (avant {{year}})"
+    },
+    "stats": {
+      "total": "Total",
+      "open": "Ouvert",
+      "inProgress": "En cours",
+      "pending": "En attente",
+      "pendingSupplier": "Att. fournisseur",
+      "resolved": "Résolu",
+      "closed": "Fermé",
+      "rejected": "Rejeté"
+    },
+    "filters": {
+      "label": "Filtres",
+      "search": "Recherche",
+      "searchPlaceholder": "ID ou titre…",
+      "status": "Statut",
+      "statusAll": "Tous les statuts",
+      "priority": "Priorité",
+      "priorityAll": "Toutes les priorités",
+      "category": "Catégorie",
+      "categoryAll": "Toutes les catégories",
+      "assignment": "Assignation",
+      "assignmentAll": "Assignation",
+      "assigned": "Assignés",
+      "unassigned": "Non assignés",
+      "closeYear": "Année de clôture",
+      "closeYearAll": "Année",
+      "reset": "Réinitialiser",
+      "countSuffix_one": "ticket",
+      "countSuffix_other": "tickets",
+      "outOf": "sur {{total}} total",
+      "monthAll": "Tous les mois" 
+    },
+    "table": {
+      "id": "ID",
+      "title": "Titre",
+      "category": "Catégorie",
+      "priority": "Priorité",
+      "status": "Statut",
+      "sla": "SLA",
+      "employee": "Employé",
+      "technician": "Technicien",
+      "createdAt": "Créé le",
+      "assignedAt": "Assigné le",
+      "closedAt": "Date clôture"
+    },
+    "row": {
+      "unassigned": "Non assigné"
+    },
+    "empty": "Aucun ticket pour les filtres sélectionnés.",
+    "loading": "Chargement…",
+    "sla": {
+      "na": "N/A",
+      "exceeded": "dépassé +{{h}}h {{m}}m",
+      "closed": "clôturé ✓",
+      "frozen": "{{h}}h {{m}}m figé",
+      "remaining": "{{h}}h {{m}}m",
+      "alert": "⚠ +{{h}}h {{m}}m dépassé",
+      "alertBanner": "{{count}} ticket(s) ont dépassé le délai SLA"
+    }
+  },
+
+  "ticketDetail": {
+    "back": "Retour aux tickets",
+    "reference": "Titre du Ticket",
+    "description": "Description ",
+    "info": "Informations du ticket",
+    "assignedTech": "Technicien assigné",
+    "assignedByManager": "Assigné par ",
+    "aManager":          " un manager",
+    "managedByYou": "Vous gérez ce ticket",
+    "waitingExpert": "En attente d'expert",
+    "assignedOn": "Assigné le",
+    "closedOn": "Clôturé le",
+    "initialAttachments": "Pièces jointes",
+    "profile": {
+      "employee": "Employé",
+      "email": "Email",
+      "department": "Département",
+      "position": "Poste",
+      "contact": "Contact",
+      "office": "Bureau"
+    },
+    "cols": {
+      "priority": "Priorité",
+      "category": "Catégorie",
+      "service": "Service",
+      "impact": "Impact",
+      "urgency": "Urgence",
+      "createdAt": "Date Création"
+    },
+    "sla": {
+      "title": "Temps de résolution (SLA)",
+      "paused": "En pause",
+      "closed": "Clôturé",
+      "breachDetected": "Dépassement détecté",
+      "limit": "Limite",
+      "exceeded": "+{{h}}h {{m}}m dépassé",
+      "closedOk": "Clôturé — respecté ✓",
+      "frozen": "⏸ {{h}}h {{m}}m figé",
+      "remaining": "{{h}}h {{m}}m restantes"
+    },
+    "redirect": {
+      "title": "Ticket redirigé",
+      "service": "Service",
+      "technician": "Technicien",
+      "redirectedAt": "Date de redirection",
+      "reason": "Raison"
+    },
+    "modal": {
+      "title": "Ticket pris en charge",
+      "status": "En cours",
+      "body": "Vous êtes maintenant responsable de ce ticket. Que souhaitez-vous faire ?",
+      "stayHere": "Rester sur ce ticket",
+      "backToList": "Retour à la liste des tickets"
+    },
+    "btn": {
+      "takeCharge": "Prendre en charge",
+      "alreadyAssigned": "Déjà Assigné",
+      "taking": "Traitement..."
+    }
+  },
+
+  "accueilTech": {
+    "loading": "Chargement…",
+    "error": "Impossible de charger le tableau de bord. Vérifiez votre connexion puis réessayez.",
+    "retry": "Réessayer",
+    "timeAgo": {
+      "justNow": "à l'instant",
+      "days": "j"
+    },
+    "header": {
+      "subtitle": "Tableau de bord · Technicien",
+      "title": "Mes interventions"
+    },
+    "stats": {
+      "overdue": "En retard",
+      "inProgress": "En cours",
+      "pending": "En attente",
+      "activeTotal": "Total actif"
+    },
+    "charts": {
+      "priority": "Priorité · actifs",
+      "categories": "Catégories · service",
+      "volumeTitle": "Volume d'activité mensuel",
+      "volumeSubtitle": "Assignés vs résolus/fermés · {{year}}"
+    },
+    "spark": {
+      "assigned": "Assignés",
+      "resolved": "Résolus/Fermés",
+      "remaining": "Restants"
+    },
+    "table": {
+      "title": "Tickets récemment assignés",
+      "id": "ID",
+      "title_col": "Titre",
+      "priority": "Priorité",
+      "status": "Statut",
+      "lastActivity": "Dernière activité"
+    },
+    "activity": {
+  "solution":  "Solution envoyée",
+  "assigned":  "Ticket assigné",
+  "confirm":   "Confirmation demandée",
+  "status":    "Statut mis à jour",
+  "info":      "Info demandée",
+  "reopen":    "Ticket rouvert",
+  "emp_reply": "Réponse employé"
+}
+  },
+
+  "ticketDetailTech": {
+    "loading": "Chargement du ticket...",
+    "notFound": "Ticket introuvable.",
+    "error": "Erreur serveur",
+    "errorClose": "Erreur lors de la fermeture.",
+    "errorRedirect": "Erreur lors de la redirection.",
+    "actuality": {
+      "assigned": "Ticket assigné",
+      "reopened": "Ticket réouvert"
+    }
+  },
+
+"confirmModal": {
+  "title": "Confirmer la prise en charge",
+  "body": "Êtes-vous sûr de vouloir prendre en charge ce ticket ? Vous en serez responsable.",
+  "confirm": "Oui, je prends en charge",
+  "cancel": "Annuler"
+},
+  "components": {
+    "actuality": {
+      "title": "Actualité",
+      "empty": "Aucune activité"
+    },
+    "header": {
+      "assignedTickets": "Tickets Assignés",
+      "previous": "Précédent",
+      "next": "Suivant"
+    },
+    "ticketInfo": {
+      "employeeCard": "Informations Employé",
+      "fields": {
+        "department": "Département",
+        "jobTitle": "Titre du poste",
+        "phone": "Numéro",
+        "office": "Bureau",
+        "assignedBy": "Assigné par",
+        "createdOn": "Créé le",
+        "assignedOn": "Assigné le",
+        "closedOn": "Clôturé le"
+      },
+      "noDescription": "Aucune description.",
+      "directAssignment": "Prise en charge directe",
+      "redirect": {
+        "title": "Ticket redirigé",
+        "by": "Par :",
+        "previousTech": "Ancien tech :"
+      },
+      "sla": {
+        "onHold": "En pause",
+        "closed": "Clôturé",
+        "exceededBy": "Dépassé de {{h}}h {{m}}m",
+        "respected": "Respecté ✓",
+        "frozen": "⏸ {{h}}h {{m}}m figé",
+        "alertExceeded": "⚠ Dépassé de {{h}}h {{m}}m",
+        "remaining": "{{h}}h {{m}}m restants",
+        "deadline": "Limite :",
+        "at": "à"
+      },
+      "status": {
+        "label": "Statut :",
+        "locked": "Ticket fermé — statut verrouillé",
+        "saving": "Sauvegarde..."
+      }
+    }
+  },
+
+  "conv": {
+    "conversation": "Conversation",
+    "msg": "msg",
+    "noMessages": "Aucun message",
+    "messagesWillAppear": "Les échanges apparaîtront ici.",
+    "tabs": {
+      "respond": "Répondre",
+      "redirect": "Rediriger",
+      "close": "Fermer"
+    },
+    "closedWithoutConfirmation": "Clôturé sans confirmation",
+    "ticketClosed": "Ce ticket est clôturé",
+"ticketClosedNoRedirect": "Ce ticket est clôturé — la redirection n'est plus disponible",
+"noClosingNote": "Aucune note de fermeture enregistrée",
+    "ticketClosedNoAction": "Ticket fermé — aucune action disponible",
+    "finalSolution": "Solution finale",
+    "attachments": "Pièces jointes",
+    "closingNote": "Note de fermeture",
+    "solution": "Solution",
+    "comment": "Commentaire",
+    "previousSolutionReopened": "Solution précédente ",
+    "delete": "Supprimer",
+    "orSendNewSolution": "ou envoyez une nouvelle solution ci-dessous pour la remplacer.",
+    "solutionSentAwaitingConfirm": "Solution envoyée — en attente de la confirmation de l'employé.",
+    "resolutionConfirmedByEmployee": "Résolution confirmée par l'employé.",
+    "describeSolution": "Décrivez la solution...",
+    "addComment": "Ajoutez un commentaire...",
+    "sending": "Envoi...",
+    "sendSolution": "Envoyer solution",
+    "sendComment": "Envoyer commentaire",
+    "confirmationWillBeSent": "Une demande de confirmation sera envoyée à l'employé.",
+    "redirectHint": "Choisissez un service (obligatoire), puis un technicien de ce service (optionnel).",
+    "service": "Service",
+    "chooseService": "Choisir un service...",
+    "technician": "Technicien",
+    "optional": "optionnel",
+    "noTechnicianServiceOnly": "Aucun (service seulement)",
+    "category": "Catégorie",
+    "chooseCategory": "Choisir une catégorie...",
+    "reason": "Raison",
+    "whyRedirect": "Pourquoi rediriger ?",
+    "redirect": "Rediriger",
+    "closed": "Fermé",
+    "note": "Note",
+    "awaitingEmployeeConfirmation": "En attente de confirmation de l'employé.",
+    "manualClose": "Fermeture manuelle",
+    "manualCloseDescription": "Résolu hors système (téléphone, sur site...) ? Documentez la solution avant de fermer.",
+    "closeManually": "Fermer manuellement",
+    "employeeConfirmedResolution": "L'employé a confirmé la résolution — vous pouvez fermer le ticket.",
+    "recordedSolution": "Solution enregistrée",
+    "editable": "modifiable",
+    "solutionAttachments": "Pièces jointes de la solution",
+    "closingNotePlaceholder": "Ex : Confirmé par l'employé le 25/04...",
+    "closing": "Fermeture...",
+    "closeAndSaveSolution": "Fermer & enregistrer la solution",
+    "errorDeleteFile": "Erreur suppression fichier",
+    "tags": {
+  "solution":         "Solution",
+  "info":             "Commentaire",
+  "redirect":         "Redirigé",
+  "confirm":          "Confirmation envoyée",
+  "emp_reply":        "Réponse employé",
+  "confirmed":        "Résolution confirmée",
+  "rejected_confirm": "Solution refusée"
+},
+"confirmQuestion":    "Le problème est-il résolu ?",
+"confirmYes":         "Oui, résolu",
+"confirmNo":          "Non, toujours un problème",
+"youLabel":           "Vous",
+"status": {
+  "closed": "Ticket clôturé",
+  "closedWithNote": "Ticket clôturé . {{note}}",
+  "redirected": "Ticket redirigé par {{by}} . {{reason}}",
+  "changed": "Statut mis à jour"
+}
+  },
+
+  "categories": {
+    "hardware": "Matériel",
+    "software": "Logiciels",
+    "network": "Réseau",
+    "access": "Accès",
+    "security": "Sécurité",
+    "account": "Compte"
+  },
+
+  "fileAttachment": {
+    "attach": "Joindre"
+  },
+  "manualClose": {
+  "title":                "Fermer le ticket manuellement",
+  "subtitle":             "Utilisez cette option si vous avez résolu le problème par téléphone ou en personne.",
+  "solutionLabel":        "Solution",
+  "solutionPlaceholder":  "Décrivez la solution apportée...",
+  "noteLabel":            "Note de fermeture",
+  "optional":             "optionnelle",
+  "notePlaceholder":      "Ex : Résolu par téléphone à 11h30 — problème confirmé résolu par l'employé.",
+  "attachmentsLabel":     "Pièces jointes (optionnel)",
+  "attachBtn":            "Joindre un fichier",
+  "cancel":               "Annuler",
+  "closing":              "Fermeture...",
+  "confirm":              "Fermer le ticket"
+},
+  "constants": {
+    "priority": {
+      "high":     "Haute",
+      "critical": "Critique",
+      "medium":   "Normale",
+      "low":      "Basse"
+    },
+    "impact": {
+      "low": "Une personne",
+      "medium": "Un service",
+      "high": "Entreprise"
+    },
+    "urgency": {
+      "low": "Peut travailler",
+      "medium": "Partiellement bloqué",
+      "high": "Complètement bloqué"
+    },
+    "category": {
+      "hardware": "Matériel",
+      "software": "Logiciels",
+      "network":  "Réseau",
+      "access":   "Accès",
+      "security": "Sécurité",
+      "account":  "Compte"
+    },
+    "type": {
+      "incident":        "Incident",
+      "service_request": "Demande de service",
+      "change":          "Changement",
+      "problem":         "Problème"
+    },
+    "status": {
+      "open":             "Ouvert",
+      "in_progress":      "En cours",
+      "pending":          "En attente",
+      "pending_supplier": "Att. fournisseur",
+      "resolved":         "Résolu",
+      "closed":           "Fermé",
+      "rejected":         "Rejeté"
+    },
+    "actLabel": {
+      "assigned":         "Ticket assigné",
+      "solution":         "Solution envoyée, confirmation en attente",
+      "info":             "Demande d'info envoyée à l'employé",
+      "redirect":         "Ticket redirigé",
+      "confirm":          "Demande de confirmation envoyée",
+      "emp_reply":        "Réponse de l'employé",
+      "confirmed":        "Résolution confirmée par l'employé",
+      "rejected_confirm": "L'employé a refusé la solution",
+      "comment":          "Note ajoutée"
+    },
+    "actMeta": {
+      "assigned":         "Ticket assigné",
+      "solution":         "Solution",
+      "info":             "Demande d'info",
+      "confirm":          "Confirmation",
+      "emp_reply":        "Réponse employé",
+      "confirmed":        "Résolution confirmée",
+      "rejected_confirm": "Solution refusée",
+      "redirect":         "Redirection",
+      "status":           "Changement statut",
+      "comment":          "Note interne"
+    }
+  }
+}

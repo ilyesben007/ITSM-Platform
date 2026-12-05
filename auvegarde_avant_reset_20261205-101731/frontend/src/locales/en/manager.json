@@ -1,0 +1,304 @@
+{
+  "table": {
+    "id": "#",
+    "title": "Title",
+    "employee": "Employee",
+    "service": "Service",
+    "priority": "Priority",
+    "status": "Status"
+  }, 
+  "technicians": {
+    "title": "Technicians and Tasks",
+    "subtitle": "Track tickets assigned to technicians in your service.",
+    "loading": "Loading technicians...",
+    "loadError": "Unable to load technicians and their tasks.",
+    "retry": "Retry",
+    "service": "Service",
+    "search": "Search a technician or ticket...",
+    "allStatuses": "All statuses",
+    "technician": "Technician",
+    "email": "Email",
+    "tasks": "Assigned tickets",
+    "active": "Active",
+    "noTechnicians": "No technicians are associated with your service.",
+    "noTasks": "No tickets assigned.",
+    "activeAccount": "Active",
+    "inactiveAccount": "Inactive",
+    "ticket": "Ticket",
+    "status": "Status",
+    "priority": "Priority",
+    "createdAt": "Created",
+    "unassignedService": "No service assigned"
+  },
+  "components": {
+  "header": {
+    "previous": "Previous",
+    "next": "Next"
+  }
+},
+
+  "status": {
+    "in_progress": "In Progress",
+    "resolved": "Resolved",
+    "pending": "Pending",
+    "rejected": "Rejected",
+    "closed": "Closed",
+    "open": "Open"
+  },
+
+  "priority": {
+    "high": "High",
+    "normal": "Normal",
+    "low": "Low",
+    "critical": "Critical",
+    "medium": "Medium"
+  },
+
+  "accueil": {
+    "title": "Global Ticket Overview",
+    "subtitle": "Real-time tracking of all DJEZZY tickets",
+    "byService": "Distribution by Service",
+    "byPriority": "Distribution by Priority",
+    "techPerformance": "Technician Performance",
+    "recentTickets": "Recent Tickets",
+    "resolvedCount": "{{count}} resolved ticket(s)",
+    "stats": {
+      "total": "Total",
+      "inProgress": "In Progress",
+      "pending": "Pending",
+      "resolved": "Resolved",
+      "rejected": "Rejected"
+    }
+  },
+
+  "performances": {
+    "title": "Analytics & Performance",
+    "managerView": "Manager View",
+    "loading": "Loading dashboard...",
+    "loadError": "Unable to load performance tracking.",
+    "retry": "Retry",
+    "kpi": {
+      "total": "Total Tickets",
+      "serviceRate": "Resolution Rate",
+      "resolved": "Resolved Tickets",
+      "slaIn": "Within SLA",
+      "slaOut": "Outside SLA"
+    },
+
+    "filter": {
+      "filterBy": "Filter by:",
+      "year": "Year",
+      "month": "Month",
+      "all": "All",
+      "allPeriods": "All periods",
+      "reset": "Reset"
+    },
+"sheets": {
+  "statuses":    "Statuses",
+  "technicians": "Technicians",
+  "priorities":  "Priorities",
+  "trends":      "Trends",
+  "categories":  "Categories",
+  "types":       "Types",
+  "urgency":     "Urgency",
+  "impact":      "Impact"
+},
+"export": {
+  "excel":              "Excel",
+  "pdf":                "PDF Report",
+  "reportTitle":        "Performance Report",
+  "period":             "Period",
+  "indicator":          "Indicator",
+  "value":              "Value",
+  "count":              "Count",
+  "month":              "Month",
+  "totalService":       "Total Tickets (Service)",
+  "resolutionService":  "Resolution Rate (Service)",
+  "resolutionGlobal":   "Resolution Rate (Global)",
+  "slaIn":              "Tickets Within SLA",
+  "slaOut":             "Tickets Outside SLA",
+  "status":   "Status",
+"category": "Category",
+"priority": "Priority",
+"type":     "Type",
+"urgency":  "Urgency",
+"impact":   "Impact"
+},
+    "sections": {
+      "teamEfficiency": "Team Efficiency",
+      "fluxDistribution": "Ticket Distribution",
+      "categoryDistribution": "Distribution by Category",
+      "timeTrends": "Time Trends"
+    },
+"charts": {
+  "workVolume":              "Workload by Technician",
+  "currentStatus":           "Current Ticket Status",
+  "typeDistribution":        "Distribution by Type",
+  "ticketsByCategory":       "Tickets by Category",
+  "dailyEvolution":          "Daily Evolution",
+  "monthlyEvolution":        "Monthly Evolution",
+  "avg":                     "Avg",
+  "total":                   "Total",
+  "priorityDistribution":    "Distribution by Priority",
+  "categoryDistribution":    "Distribution by Category",
+  "urgencyDistribution":     "Distribution by Urgency",
+  "impactDistribution":      "Distribution by Impact"
+},
+
+    "techDetail": {
+      "title": "Technician Details",
+      "rateNote": "Rate = assigned ÷ total service",
+      "tech": "Technician",
+      "assigned": "Assigned",
+      "resolved": "Resolved",
+      "closed": "Closed",
+      "rejected": "Rejected",
+      "resolutionRate": "Resolution Rate",
+      "noTech": "No technician found",
+      "excellent": "Excellent",
+      "average": "Average",
+      "weak": "Weak"
+    },
+
+    "statusDistribution": "Distribution by Status"
+  },
+
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "performances": "Performance",
+    "tickets": "Tickets",
+    "team": "My Team",
+    "reports": "Reports",
+    "settings": "Settings"
+  },
+
+  "ticketsService": {
+          "exportedBy": "Exported by",
+    "headerManage": "Ticket Management",
+    "headerService": "Service Tickets",
+    "allTickets": "All Tickets",
+    "service": "Service",
+    "loading": "Loading…",
+    "tabs": {
+      "current": "Current Tickets",
+      "archives": "Archives (before {{year}})"
+    },
+    "filters": {
+      "label": "Filters",
+      "search": "Search",
+      "searchPlaceholder": "ID or title…",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "category": "Category",
+      "allCategories": "All categories",
+      "assignment": "Assignment",    
+      "allYears": "years",
+      "all": "assignment",
+      "assigned": "Assigned",
+      "unassigned": "Unassigned",
+      "closureYear": "Closure Year",
+      "reset": "Reset",
+      "count": "{{shown}} ticket{{shownPlural}} of {{total}} total",
+      "countSimple": "{{shown}} ticket{{shownPlural}}",
+      "monthAll": "months",
+        "month": "Month"
+    },
+    "cols": {
+      "id": "ID",
+      "title": "Title",
+      "category": "Category",
+      "priority": "Priority",
+      "status": "Status",
+      "sla": "SLA",
+      "employee": "Employee",
+      "technician": "Technician",
+      "createdAt": "Created",
+      "assignedAt": "Assigned",
+      "closedAt": "Closed"
+    },
+    "unassigned": "Unassigned",
+    "noTickets": "No tickets match the selected filters.",
+    "loadError": "Unable to load tickets and their filters.",
+    "retry": "Retry",
+    "sla": {
+      "na": "N/A",
+      "exceeded": "exceeded +{{h}}h {{m}}m",
+      "closed": "closed ✓",
+      "frozen": "{{h}}h {{m}}m frozen",
+      "remaining": "{{h}}h {{m}}m",
+      "alert": "⚠ +{{h}}h {{m}}m exceeded",
+      "alertBanner": "{{count}} ticket(s) have exceeded the SLA deadline"
+    }
+  },
+
+  "ticketDetail": {
+    "back": "Back to tickets",
+    "loadError": "Unable to load this ticket.",
+    "technicianLoadError": "Unable to load technicians and their active workload.",
+    "assignmentError": "Unable to assign this ticket.",
+    "noTechnicians": "No active technicians are associated with this service.",
+    "assigning": "Assigning…",
+    "reference": "Ticket Title",
+    "description": "Description",
+    "info": "Ticket Information",
+    "assignedTech": "Assigned Technician",
+    "assignedByManager": "Assigned by ",
+        "initialAttachments": "Attachments",
+    "aManager":          "a manager",
+    "managedByYou": "You are managing this ticket",
+    "waitingExpert": "Waiting for expert",
+    "assignedOn": "Assigned on",
+    "closedOn": "Closed on",
+    "profile": {
+      "employee": "Employee",
+      "email": "Email",
+      "department": "Department",
+      "position": "Position",
+      "contact": "Contact",
+      "office": "Office"
+    },
+    "cols": {
+      "priority": "Priority",
+      "category": "Category",
+      "service": "Service",
+      "impact": "Impact",
+      "urgency": "Urgency",
+      "createdAt": "Created On"
+    },
+    "sla": {
+      "title": "Resolution Time (SLA)",
+      "paused": "On hold",
+      "closed": "Closed",
+      "breachDetected": "Breach detected",
+      "limit": "Deadline",
+      "exceeded": "+{{h}}h {{m}}m exceeded",
+      "closedOk": "Closed — respected ✓",
+      "frozen": "⏸ {{h}}h {{m}}m frozen",
+      "remaining": "{{h}}h {{m}}m remaining"
+    },
+    "redirect": {
+      "title": "Redirected Ticket",
+      "service": "Service",
+      "technician": "Technician",
+      "redirectedAt": "Redirected on",
+      "reason": "Reason" 
+    },
+    "modal": {
+      "title": "Ticket assigned to ",
+      "status": "In Progress",
+      "body": "What would you like to do next?",
+      "stayHere": "Stay on this ticket",
+      "backToList": "Back to ticket list"
+    },
+"takenByTech": "Taken over by the technician",
+"btn": {
+  "alreadyAssigned": "Already Assigned",
+  "cancel": "Cancel",
+  "assignTicket": "Assign ticket",
+  "modifyExpert": "Modify expert",
+  "confirmModify": "Confirm modification",
+  "assign": "Assign",
+  "taking": "Processing..."
+}
+  }
+}

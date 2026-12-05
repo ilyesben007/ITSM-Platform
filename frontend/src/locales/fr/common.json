@@ -1,0 +1,116 @@
+{
+  "status": {
+    "open": "Ouvert",
+    "in_progress": "En cours",
+    "pending": "En attente",
+    "pending_supplier": "En attente fournisseur",
+    "resolved": "Résolu",
+    "closed": "Fermé",
+    "rejected": "Rejeté"
+  },
+
+  "category": {
+    "hardware": "Matériel",
+    "software": "Logiciel",
+    "network": "Réseau",
+    "access": "Accès",
+    "security": "Sécurité",
+    "account": "Compte"
+  },
+
+"urgency": {
+  "low": "Peut encore travailler",
+  "medium": "Partiellement bloqué",
+  "high": "Complètement bloqué"
+},
+"impact": {
+  "low": "Une personne",
+  "medium": "Un service",
+  "high": "Toute l'entreprise"
+},
+
+  "priority": {
+    "low": "Faible",
+    "medium": "Moyen",
+    "high": "Élevé",
+    "critical": "Critique"
+  },
+
+  "date": {
+    "locale": "fr-FR",
+    "short": "DD/MM/YYYY",
+    "long": "D MMMM YYYY",
+    "withTime": "DD/MM/YYYY à HH:mm",
+    "timeOnly": "HH:mm",
+    "relative": {
+      "justNow": "À l'instant",
+      "minutesAgo": "Il y a {{count}} min",
+      "hoursAgo": "Il y a {{count}}h",
+      "daysAgo": "Il y a {{count}}j",
+      "yesterday": "Hier",
+      "daysFromNow": "Dans {{count}}j",
+      "hoursFromNow": "Dans {{count}}h"
+    },
+    "months": {
+      "january": "Janvier",
+      "february": "Février",
+      "march": "Mars",
+      "april": "Avril",
+      "may": "Mai",
+      "june": "Juin",
+      "july": "Juillet",
+      "august": "Août",
+      "september": "Septembre",
+      "october": "Octobre",
+      "november": "Novembre",
+      "december": "Décembre"
+    },
+    "days": {
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche"
+    }
+  },
+  
+  "loading": "Chargement…" ,
+  
+  "refresh": {
+  "label": "Actualiser",
+  "loading": "Actualisation…"
+},
+"history": {
+  "technicianTookOver": "Le technicien {{name}} a pris en charge le ticket",
+"ticketAssigned":     "Ticket assigné au technicien {{name}} par le manager",
+  "statusChanged": "Statut changé en : {{status}}",
+  "confirmationRequested": "Demande de confirmation de résolution envoyée à l'employé",
+  "ticketClosedWithNote": "Ticket fermé. Note : {{note}}",
+  "ticketRedirected": "Redirigé par {{by}}",
+  "employeeConfirmed": "L'employé a confirmé la résolution",
+  "employeeRejected": "L'employé a signalé que le problème persiste",
+  "employeeUpdated": "Mis à jour par l'employé : {{detail}}",
+  "ticketClosed": "Ticket fermé manuellement par le technicien : {{name}}",
+  "employeeReopened": "Ticket réouvert par l'employé : {{name}}",
+  "internalNote": "Note interne ajoutée par {{name}}",
+  "solutionProposed": "Solution proposée par le technicien : {{name}}",
+  "ticketCreated": "Ticket créé par l'employé : {{name}}",
+  "ticketReassigned": "Ticket réassigné de {{from}} à {{to}}",
+  "employeeReply": "Réponse de l'employé : {{detail}}",
+  "technicianReply": "Réponse du technicien : {{detail}}",
+  "changes": {
+    "title_changed": "Titre modifié",
+    "description_changed": "Description modifiée",
+    "impact_changed": "Impact : {{from}} → {{to}}",
+    "urgency_changed": "Urgence : {{from}} → {{to}}",
+    "status_changed": "Statut : {{from}} → {{to}}"
+  }
+},
+"type": {
+  "service_request": "Demande de service",
+  "problem": "Problème"
+},
+"exportedBy": "Exporté par {{name}} · {{date}}"
+}

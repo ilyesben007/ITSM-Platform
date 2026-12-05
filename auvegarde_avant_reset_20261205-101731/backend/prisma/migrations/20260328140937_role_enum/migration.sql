@@ -1,0 +1,1 @@
+-- No change needed, just to test if migration dir exists

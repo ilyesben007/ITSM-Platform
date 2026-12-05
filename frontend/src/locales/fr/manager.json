@@ -1,0 +1,307 @@
+{
+  "table": {
+    "id": "#",
+    "title": "Titre",
+    "employee": "Employé",
+    "service": "Service",
+    "priority": "Priorité",
+    "status": "Statut"
+  },
+  "technicians": {
+    "title": "Techniciens et tâches",
+    "subtitle": "Suivez les tickets assignés aux techniciens de votre service.",
+    "loading": "Chargement des techniciens...",
+    "loadError": "Impossible de charger les techniciens et leurs tâches.",
+    "retry": "Réessayer",
+    "service": "Service",
+    "search": "Rechercher un technicien ou un ticket...",
+    "allStatuses": "Tous les statuts",
+    "technician": "Technicien",
+    "email": "E-mail",
+    "tasks": "Tickets assignés",
+    "active": "Actifs",
+    "noTechnicians": "Aucun technicien n'est associé à votre service.",
+    "noTasks": "Aucun ticket assigné.",
+    "activeAccount": "Actif",
+    "inactiveAccount": "Inactif",
+    "ticket": "Ticket",
+    "status": "Statut",
+    "priority": "Priorité",
+    "createdAt": "Créé le",
+    "unassignedService": "Aucun service associé"
+  },
+
+  "components": {
+  "header": {
+    "previous": "Précédent",
+    "next": "Suivant"
+  }
+},
+  "status": {
+    "in_progress": "En cours",
+    "resolved": "Résolu",
+    "pending": "En attente",
+    "rejected": "Rejeté",
+    "closed": "Clôturé",
+    "open": "Ouvert"
+  },
+
+  "priority": {
+    "high": "Haute",
+    "normal": "Normale",
+    "low": "Basse",
+    "critical": "Critique",
+    "medium": "Moyenne"
+  },
+
+  "accueil": {
+    "title": "Vue globale des tickets",
+    "subtitle": "Suivi en temps réel de tous les tickets DJEZZY",
+    "byService": "Répartition par service",
+    "byPriority": "Répartition par priorité",
+    "techPerformance": "Performance des techniciens",
+    "recentTickets": "Tickets récents",
+    "resolvedCount": "{{count}} résolus",
+    "stats": {
+      "total": "Total",
+      "inProgress": "En cours",
+      "pending": "En attente",
+      "resolved": "Résolus",
+      "rejected": "Rejetés"
+    }
+  },
+
+  "performances": {
+    "title": "Analytique & Performance",
+    "managerView": "Vue manager",
+    "loading": "Chargement du tableau de bord…",
+    "loadError": "Impossible de charger le suivi des performances.",
+    "retry": "Réessayer",
+
+    "kpi": {
+      "total": "Total tickets",
+      "serviceRate": "Taux de résolution",
+      "resolved": "Tickets résolus",
+      "slaIn": "Dans les délais SLA",
+      "slaOut": "Hors délais SLA"
+    },
+
+    "filter": {
+      "filterBy": "Filtrer par :",
+      "year": "Année",
+      "month": "Mois",
+      "all": "Tous",
+      "allPeriods": "Toutes les périodes",
+      "reset": "Réinitialiser"
+    },
+
+    "sections": {
+      "teamEfficiency": "Efficacité de l'équipe",
+      "fluxDistribution": "Répartition des tickets",
+      "categoryDistribution": "Répartition par catégorie",
+      "timeTrends": "Tendances temporelles"
+    },
+"sheets": {
+  "statuses":    "Statuts",
+  "technicians": "Techniciens",
+  "priorities":  "Priorités",
+  "trends":      "Tendances",
+  "categories":  "Catégories",
+  "types":       "Types",
+  "urgency":     "Urgence",
+  "impact":      "Impact"
+},
+"export": {
+  "excel":              "Excel",
+  "pdf":                "Rapport PDF",
+  "reportTitle":        "Rapport de Performance",
+  "period":             "Période",
+  "indicator":          "Indicateur",
+  "value":              "Valeur",
+  "count":              "Nombre",
+  "month":              "Mois",
+  "totalService":       "Total Tickets (Service)",
+  "resolutionService":  "Taux de résolution (Service)",
+  "resolutionGlobal":   "Taux de résolution (Global)",
+  "slaIn":              "Tickets dans les délais",
+  "slaOut":             "Tickets hors délais",
+  "status":   "Statut",
+"category": "Catégorie",
+"priority": "Priorité",
+"type":     "Type",
+"urgency":  "Urgence",
+"impact":   "Impact"
+},
+"charts": {
+  "workVolume":              "Charge de travail par technicien",
+  "currentStatus":           "Statut actuel des tickets",
+  "typeDistribution":        "Répartition par type",
+  "ticketsByCategory":       "Tickets par catégorie",
+  "dailyEvolution":          "Évolution journalière",
+  "monthlyEvolution":        "Évolution mensuelle",
+  "avg":                     "Moy",
+  "total":                   "Total",
+  "priorityDistribution":    "Répartition par priorité",
+  "categoryDistribution":    "Répartition par catégorie",
+  "urgencyDistribution":     "Répartition par urgence",
+  "impactDistribution":      "Répartition par impact"
+},
+
+    "techDetail": {
+      "title": "Détail des techniciens",
+      "rateNote": "Taux = assignés ÷ total service",
+      "tech": "Technicien",
+      "assigned": "Assignés",
+      "resolved": "Résolus",
+      "closed": "Clôturés",
+      "rejected": "Rejetés",
+      "resolutionRate": "Taux de résolution",
+      "noTech": "Aucun technicien trouvé",
+      "excellent": "Excellent",
+      "average": "Moyen",
+      "weak": "Faible"
+    },
+
+    "statusDistribution": "Répartition par statut"
+  },
+
+  "sidebar": {
+    "dashboard": "Tableau de bord",
+    "performances": "Performance",
+    "tickets": "Tickets",
+    "team": "Mon équipe",
+    "reports": "Rapports",
+    "settings": "Paramètres"
+  },
+
+  "ticketsService": {
+    "exportedBy": "Exporté par",
+    "headerManage": "Gestion des tickets",
+    "headerService": "Tickets du service",
+    "allTickets": "Tous les tickets",
+    "service": "Service",
+    "loading": "Chargement…",
+    "tabs": {
+      "current": "Tickets actuels",
+      "archives": "Archives (avant {{year}})"
+    },
+    "filters": {
+      "label": "Filtres",
+      "search": "Recherche",
+      "searchPlaceholder": "ID ou titre…",
+      "status": "Statut",
+      "allStatuses": "Tous les statuts",
+      "category": "Catégorie",
+      "allCategories": "Toutes les catégories",
+      "assignment": "Assignation",
+        "all": "Assignation",
+  "allYears": "Année",
+      "assigned": "Assignés",
+      "unassigned": "Non assignés",
+      "closureYear": "Année de clôture",
+      "reset": "Réinitialiser",
+      "count": "{{shown}} ticket{{shownPlural}} sur {{total}} total",
+      "countSimple": "{{shown}} ticket{{shownPlural}}",
+      "monthAll": "mois",
+      
+        "month": "Mois"
+    },
+    "cols": {
+      "id": "ID",
+      "title": "Titre",
+      "category": "Catégorie",
+      "priority": "Priorité",
+      "status": "Statut",
+      "sla": "SLA",
+      "employee": "Employé",
+      "technician": "Technicien",
+      "createdAt": "Créé le",
+      "assignedAt": "Assigné le",
+      "closedAt": "Date clôture"
+    },
+    "unassigned": "Non assigné",
+    "noTickets": "Aucun ticket pour les filtres sélectionnés.",
+    "loadError": "Impossible de charger les tickets et leurs filtres.",
+    "retry": "Réessayer",
+    "sla": {
+      "na": "N/A",
+      "exceeded": "dépassé +{{h}}h {{m}}m",
+      "closed": "clôturé ✓",
+      "frozen": "{{h}}h {{m}}m figé",
+      "remaining": "{{h}}h {{m}}m",
+      "alert": "⚠ +{{h}}h {{m}}m dépassé",
+      "alertBanner": "{{count}} ticket(s) ont dépassé le délai SLA"
+    }
+  },
+
+  "ticketDetail": {
+    "back": "Retour aux tickets",
+    "loadError": "Impossible de charger ce ticket.",
+    "technicianLoadError": "Impossible de charger la liste des techniciens et leur charge active.",
+    "assignmentError": "Impossible d’assigner ce ticket.",
+    "noTechnicians": "Aucun technicien actif n’est associé à ce service.",
+    "assigning": "Assignation…",
+    "reference": "Titre du Ticket",
+    "description": "Description ",
+    "info": "Informations du ticket",
+    "assignedTech": "Technicien assigné",
+    "assignedByManager": "Assigné par ",
+    "aManager":          " un manager",
+    "managedByYou": "Vous gérez ce ticket",
+    "waitingExpert": "En attente d'expert",
+    "assignedOn": "Assigné le",
+    "closedOn": "Clôturé le",
+    "profile": {
+      "employee": "Employé",
+      "email": "Email",
+      "department": "Département",
+      "position": "Poste",
+      "contact": "Contact",
+      "office": "Bureau"
+    },
+        "initialAttachments": "Pièces jointes",
+    "cols": {
+      "priority": "Priorité",
+      "category": "Catégorie",
+      "service": "Service",
+      "impact": "Impact",
+      "urgency": "Urgence",
+      "createdAt": "Date Création"
+    },
+    "sla": {
+      "title": "Temps de résolution (SLA)",
+      "paused": "En pause",
+      "closed": "Clôturé",
+      "breachDetected": "Dépassement détecté",
+      "limit": "Limite",
+      "exceeded": "+{{h}}h {{m}}m dépassé",
+      "closedOk": "Clôturé — respecté ✓",
+      "frozen": "⏸ {{h}}h {{m}}m figé",
+      "remaining": "{{h}}h {{m}}m restantes"
+    },
+    "redirect": {
+      "title": "Ticket redirigé",
+      "service": "Service",
+      "technician": "Technicien",
+      "redirectedAt": "Date de redirection",
+      "reason": "Raison"
+    },
+    "modal": {
+      "title": "Ticket assigné à ",
+      "status": "En cours",
+      "body": "Que souhaitez-vous faire ensuite ?",
+      "stayHere": "Rester sur ce ticket",
+      "backToList": "Retour à la liste des tickets"
+    },
+"takenByTech": "Pris en charge par le technicien",
+"btn": {
+  "alreadyAssigned": "Déjà assigné",
+  "cancel": "Annuler",
+  "assignTicket": "Assigner le ticket",
+  "modifyExpert": "Modifier l'expert",
+  "confirmModify": "Confirmer la modification",
+  "assign": "Assigner",
+  "taking": "Traitement..."
+}
+  }
+}

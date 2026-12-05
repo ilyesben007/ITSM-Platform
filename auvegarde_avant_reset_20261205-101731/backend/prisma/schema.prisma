@@ -1,0 +1,168 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model ticket {
+  id                            Int                          @id @default(autoincrement())
+  title                         String                       @db.VarChar(255)
+  description                   String?
+  category                      category_enum
+  type                          request_type_enum?
+  status                        ticket_status_enum?          @default(open)
+  priority                      priority_enum?
+  impact                        impact_enum?
+  urgency                       urgency_enum?
+  service_id                    Int?
+  created_by                    Int?
+  assigned_to                   Int?
+  solution                      String?
+  is_resolved_confirmed         Boolean?                     @default(false)
+  sla_due_date                  DateTime?                    @db.Timestamp(6)
+  created_at                    DateTime?                    @default(now()) @db.Timestamp(6)
+  updated_at                    DateTime?                    @default(now()) @db.Timestamp(6)
+  ticket_assignments_history    ticket_assignments_history[]
+  ticket_attachments            ticket_attachments[]
+  ticket_comments               ticket_comments[]
+  user_ticket_assigned_toTouser users?                       @relation("ticket_assigned_toTouser", fields: [assigned_to], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  user_ticket_created_byTouser  users?                       @relation("ticket_created_byTouser", fields: [created_by], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  service                       services?                    @relation(fields: [service_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+
+  @@map("tickets")
+}
+
+model ticket_attachments {
+  id          Int       @id @default(autoincrement())
+  ticket_id   Int?
+  file_name   String?   @db.VarChar(255)
+  file_path   String?
+  uploaded_by Int?
+  uploaded_at DateTime? @default(now()) @db.Timestamp(6)
+  ticket      ticket?   @relation(fields: [ticket_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  user        users?    @relation(fields: [uploaded_by], references: [id], onDelete: NoAction, onUpdate: NoAction)
+}
+
+model services {
+  id                                                                              Int                          @id @default(autoincrement())
+  name                                                                            String                       @unique @db.VarChar(100)
+  ticket_assignments_history_ticket_assignments_history_from_service_idToservices ticket_assignments_history[] @relation("ticket_assignments_history_from_service_idToservices")
+  ticket_assignments_history_ticket_assignments_history_to_service_idToservices   ticket_assignments_history[] @relation("ticket_assignments_history_to_service_idToservices")
+  ticket                                                                          ticket[]
+  users                                                                           users[]
+}
+
+model ticket_assignments_history {
+  id                                                            Int       @id @default(autoincrement())
+  ticket_id                                                     Int?
+  from_user_id                                                  Int?
+  to_user_id                                                    Int?
+  from_service_id                                               Int?
+  to_service_id                                                 Int?
+  action                                                        String?   @db.VarChar(50)
+  reason                                                        String?
+  created_at                                                    DateTime? @default(now()) @db.Timestamp(6)
+  assigned_by                                                   Int?
+  users_ticket_assignments_history_assigned_byTousers           users?    @relation("ticket_assignments_history_assigned_byTousers", fields: [assigned_by], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  services_ticket_assignments_history_from_service_idToservices services? @relation("ticket_assignments_history_from_service_idToservices", fields: [from_service_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  users_ticket_assignments_history_from_user_idTousers          users?    @relation("ticket_assignments_history_from_user_idTousers", fields: [from_user_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  tickets                                                       ticket?   @relation(fields: [ticket_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  services_ticket_assignments_history_to_service_idToservices   services? @relation("ticket_assignments_history_to_service_idToservices", fields: [to_service_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  users_ticket_assignments_history_to_user_idTousers            users?    @relation("ticket_assignments_history_to_user_idTousers", fields: [to_user_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+}
+
+model ticket_comments {
+  id         Int       @id @default(autoincrement())
+  ticket_id  Int?
+  user_id    Int?
+  comment    String
+  created_at DateTime? @default(now()) @db.Timestamp(6)
+  tickets    ticket?   @relation(fields: [ticket_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  users      users?    @relation(fields: [user_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+}
+
+model users {
+  id                                                                        Int                          @id @default(autoincrement())
+  name                                                                      String?                      @db.VarChar(100)
+  surname                                                                   String?                      @db.VarChar(100)
+  email                                                                     String                       @unique @db.VarChar(255)
+  password                                                                  String                       @db.VarChar(255)
+  role                                                                      String                       @default("employee") @db.VarChar(50)
+  phone                                                                     String?                      @db.VarChar(20)
+  department                                                                String?                      @db.VarChar(100)
+  job_title                                                                 String?                      @db.VarChar(100)
+  office                                                                    String?                      @db.VarChar(50)
+  block_number                                                              String?                      @db.VarChar(20)
+  is_active                                                                 Boolean?                     @default(true)
+  created_at                                                                DateTime?                    @default(now()) @db.Timestamp(6)
+  service_id                                                                Int?
+  ticket_assignments_history_ticket_assignments_history_assigned_byTousers  ticket_assignments_history[] @relation("ticket_assignments_history_assigned_byTousers")
+  ticket_assignments_history_ticket_assignments_history_from_user_idTousers ticket_assignments_history[] @relation("ticket_assignments_history_from_user_idTousers")
+  ticket_assignments_history_ticket_assignments_history_to_user_idTousers   ticket_assignments_history[] @relation("ticket_assignments_history_to_user_idTousers")
+  ticket_attachments                                                        ticket_attachments[]
+  ticket_comments                                                           ticket_comments[]
+  ticket_ticket_assigned_toTouser                                           ticket[]                     @relation("ticket_assigned_toTouser")
+  ticket_ticket_created_byTouser                                            ticket[]                     @relation("ticket_created_byTouser")
+  services                                                                  services?                    @relation(fields: [service_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+}
+
+enum category_enum {
+  hardware
+  software
+  network
+  access
+  security
+  account
+}
+
+enum impact_enum {
+  low
+  medium
+  high
+}
+
+enum priority_enum {
+  low
+  medium
+  high
+  critical
+}
+
+enum request_type_enum {
+  service_request
+  problem
+}
+
+enum sla_duree {
+  jours    @map("3_jours")
+  semaine  @map("1_semaine")
+  semaines @map("2_semaines")
+}
+
+enum ticket_status_enum {
+  open
+  in_progress
+  pending
+  pending_supplier
+  closed
+  resolved
+  rejected
+}
+
+enum urgency_enum {
+  low
+  medium
+  high
+}
+
+enum user_role {
+  employee
+  technician
+  chef_service
+  manager
+  admin
+}

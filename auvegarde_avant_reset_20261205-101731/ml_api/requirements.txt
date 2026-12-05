@@ -1,0 +1,13 @@
+﻿fastapi
+uvicorn
+transformers
+torch
+langdetect
+sentencepiece
+sacremoses
+pydantic
+scikit-learn
+numpy
+scipy
+huggingface_hub
+requests

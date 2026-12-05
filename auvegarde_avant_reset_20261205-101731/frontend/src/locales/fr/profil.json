@@ -1,0 +1,36 @@
+{
+  "loading": "Chargement…",
+  "pageTitle": "Mon Profil",
+  "pageSubtitle": "Informations personnelles et professionnelles",
+  "collaboratorLabel": "Collaborateur Djezzy",
+  "active": "Actif",
+  "inactive": "Inactif",
+  "errors": {
+    "notAuthenticated": "Non authentifié",
+    "loadError": "Erreur chargement",
+    "cannotLoad": "Impossible de charger le profil.",
+    "retry": "Réessayer"
+  },
+  "roles": {
+    "employee": "Employé",
+    "technician": "Technicien",
+    "director": "directeur",
+    "manager": "Manager",
+    "admin": "Administrateur"
+  },
+  "cards": {
+    "contact": "Contact",
+    "location": "Localisation",
+    "position": "Poste"
+  },
+  "fields": {
+    "email": "Email",
+    "phone": "Téléphone",
+    "block": "Bloc",
+    "blockPrefix": "Bloc",
+    "office": "Bureau",
+    "jobTitle": "Profession",
+    "department": "Département",
+    "service": "Service"
+  }
+}
